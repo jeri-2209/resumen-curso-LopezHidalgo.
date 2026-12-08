@@ -1,6 +1,6 @@
 # Presentación del curso – Análisis de Datos
 
-**Estudiante:** Diego Alexis Quiroz Anco  
+**Estudiante:** Jeritza Lopez  
 **Curso:** Análisis de Datos – UTP
 
 ## Archivos
